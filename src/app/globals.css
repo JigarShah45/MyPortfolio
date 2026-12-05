@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  background-color: #080808;
+}
+
+@keyframes shimmerPlatinum {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.text-platinum-shimmer {
+  background: linear-gradient(
+    110deg,
+    #CDCBCA 20%,
+    #ffffff 45%,
+    #CDCBCA 60%,
+    #8d8b8a 85%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmerPlatinum 6s linear infinite;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 30s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes modalIn {
+  from {
+    opacity: 0;
+    transform: perspective(1000px) scale(0.95) rotateX(6deg);
+  }
+  to {
+    opacity: 1;
+    transform: perspective(1000px) scale(1) rotateX(0deg);
+  }
+}
+
+.animate-modalIn {
+  animation: modalIn 260ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes roleSlide {
+  0% {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  15% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  85% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+
+.animate-roleSlide {
+  animation: roleSlide 2.8s ease-in-out infinite;
+}
+
+.bg-arch-grid {
+  background-image:
+    linear-gradient(to right, rgba(205, 203, 202, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(205, 203, 202, 0.035) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+.film-grain {
+  background-image: radial-gradient(rgba(205, 203, 202, 0.06) 1px, transparent 0);
+  background-size: 3px 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee,
+  .animate-roleSlide,
+  .text-platinum-shimmer {
+    animation: none;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid #D41514;
+  outline-offset: 3px;
+}
