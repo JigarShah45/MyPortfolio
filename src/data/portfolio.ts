@@ -567,13 +567,13 @@ export const SOCIAL_LINKS: SocialLink[] = [
   {
   id: 'instagram',
   label: 'Instagram',
-  handle: '@your_username',
+  handle: '@jigarrrr_21',
   href: 'https://www.instagram.com/jigarrrr_21',
 },
 {
   id: 'x',
   label: 'X (Twitter)',
-  handle: '@your_username',
+  handle: '@jigarshah_21',
   href: 'https://x.com/jigarshah_21',
 },
 ];
