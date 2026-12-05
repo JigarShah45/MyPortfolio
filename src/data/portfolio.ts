@@ -520,7 +520,7 @@ export interface ContactChannel {
 }
 
 export interface SocialLink {
-  id: 'linkedin' | 'github' | 'instagram';
+  id: 'linkedin' | 'github' | 'instagram'  | 'x';
   label: string;
   handle: string;
   href: string;
@@ -569,5 +569,11 @@ export const SOCIAL_LINKS: SocialLink[] = [
   label: 'Instagram',
   handle: '@your_username',
   href: 'https://www.instagram.com/jigarrrr_21',
+},
+{
+  id: 'x',
+  label: 'X (Twitter)',
+  handle: '@your_username',
+  href: 'https://x.com/jigarshah_21',
 },
 ];

@@ -10,6 +10,7 @@ import {
   Github,
   Linkedin,
   Instagram,
+  X,
   Loader2,
   Mail,
   MapPin,
@@ -43,6 +44,7 @@ const SOCIAL_ICON: Record<SocialLink['id'], React.ComponentType<{ className?: st
   linkedin: Linkedin,
   github: Github,
   instagram: Instagram,
+  x: X,
   // instagram:({ className }) => <img src="/icons/instagram.svg" alt="Instagram" className={className} />,
 };
 
