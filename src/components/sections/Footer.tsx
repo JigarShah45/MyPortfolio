@@ -7,7 +7,7 @@ export default function Footer() {
             JS<span className="text-[#D41514]">.</span>
           </span>
           <span className="font-mono text-xs text-[#CDCBCA]/50">
-            © {new Date().getFullYear()} Jigar Shah — Next.js Interactive 3D Portfolio
+            © {new Date().getFullYear()} Jigar Shah — Next.js Interactive Portfolio
           </span>
         </div>
 
