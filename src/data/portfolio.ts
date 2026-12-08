@@ -190,7 +190,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     company: 'Infoway',
     period: 'Jul 2026 – Present',
     status: 'ACTIVE',
-    stack: ['PHP', 'JavaScript', 'MySQL', 'HTML', 'CSS', 'REST APIs'],
+    stack: ['PHP', 'JavaScript', 'MySQL', 'MVC', 'CodeIgniter 3', 'REST APIs'],
     highlights: [
       'Developing and maintaining full-stack web applications using PHP, JavaScript, MySQL, HTML, CSS, and modern frontend technologies.',
       'Implementing responsive user interfaces, backend functionality, database operations, and REST-based application workflows.',
@@ -280,8 +280,8 @@ export const PROJECTS: ProjectItem[] = [
     summary:
       'Built an HR management platform with RBAC, employee management, attendance, leave, salary, notifications, and audit logging. Features configurable shifts, overtime, leave workflows, salary hike proposals, CSRF protection, and Google Calendar/Meet OAuth 2.0 integration.',
     image: '/images/projects/worknexus.png',
-    tech: ['PHP', 'CodeIgniter 3', 'MySQL', 'JavaScript', 'AJAX', 'HTML', 'CSS'],
-    cardTech: ['PHP', 'CodeIgniter 3', 'MySQL', 'OAuth 2.0'],
+    tech: ['PHP', 'CodeIgniter 3', 'MySQL', 'JavaScript', 'AJAX', 'HTML', 'CSS', 'RBAC', 'OAuth 2.0', 'DataTables'],
+    cardTech: ['PHP', 'CodeIgniter 3', 'MySQL', 'OAuth 2.0', 'RBAC'],
     badges: ['RBAC + Audit Logs', 'OAuth 2.0 Sync', 'SMTP & CSRF'],
     github: 'https://github.com/JigarShah45/WorkNexus',
     architecture: {
